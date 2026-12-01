@@ -493,5 +493,53 @@
     "what": "Fifteen cameras added, including two in St. Croix County listed with The Home Depot as operator.",
     "pitch": "The roster is mostly police deployments. A big-box retailer named as operator raises a different question: who sees that data, and does any Marathon County business run its own Flock cameras feeding the same network.",
     "access": "15 added, net 2,100"
+  },
+  {
+    "name": "Cleanup Ledger: DNR opens a contamination case at the Village of Rib Mountain's own town garage",
+    "url": "https://rowanflynnpilot.github.io/wpr-cleanup-ledger/",
+    "date": "2026-12-01",
+    "what": "A new BRRTS case opened at 151609 Goose Lane, the Village of Rib Mountain town garage.",
+    "pitch": "A municipal public works yard is now a state contamination case \u2014 public property, public money, and a village board that owes residents an explanation of what was found and what cleanup will cost.",
+    "access": "3 new cases"
+  },
+  {
+    "name": "Court tracker: movement in the Weston man's attempted homicide case from the Wausau bar shooting",
+    "url": "https://rowanflynnpilot.github.io/wpr-court-tracker/",
+    "date": "2026-12-01",
+    "what": "Marathon County case 2026CF000604 updated on the watchlist November 30.",
+    "pitch": "This is the bar shooting case readers have followed since charging. The tracker flags a change but not what it is \u2014 a docket check tells us whether it's a plea, a motion, or a trial date worth calendaring.",
+    "access": "2 case updates"
+  },
+  {
+    "name": "Court tracker: Wausau man convicted of child sexual assault still awaiting sentencing",
+    "url": "https://rowanflynnpilot.github.io/wpr-court-tracker/",
+    "date": "2026-12-01",
+    "what": "Marathon County case 2023CF000217 updated November 30 on the curated watchlist.",
+    "pitch": "A 2023 case that reached conviction and has sat unsentenced. Any docket change is worth reading \u2014 a sentencing date set, or another delay, is itself the story for a case three years old.",
+    "access": "2 case updates"
+  },
+  {
+    "name": "Property transactions: 74 new Marathon County deeds recorded, led by a $272,500 Wausau sale",
+    "url": "https://rowanflynnpilot.github.io/wpr-property-transactions/",
+    "date": "2026-12-01",
+    "what": "Seventy-four new DOR sales landed, mostly recorded November 23 across Wausau and surrounding towns.",
+    "pitch": "The samples are routine \u2014 a family transfer in Cleveland, a Bird Street house, a Hidden Ridge lot. The story, if there is one, is in the rest of the batch: top prices, commercial parcels, or a buyer name repeating.",
+    "access": "74 new sales"
+  },
+  {
+    "name": "Care Ledger: three 2023 inspection files archived just as the state pulled them offline",
+    "url": "https://rowanflynnpilot.github.io/wpr-care-ledger/",
+    "date": "2026-12-01",
+    "what": "Three facility records added, including one marked expired from the state site on November 30.",
+    "pitch": "Two of the three carry enforcement documents alongside statements of deficiency \u2014 the serious end. One has now aged off DQA's public site entirely, meaning our archive may be the only copy readers can reach.",
+    "access": "3 new records"
+  },
+  {
+    "name": "Cleanup Ledger: two more regional cases open at a former Vesper bar and a vacated Stevens Point office",
+    "url": "https://rowanflynnpilot.github.io/wpr-cleanup-ledger/",
+    "date": "2026-12-01",
+    "what": "New BRRTS cases opened at the former 8 Corners Bar and the former Great Lakes Educational Loan Services site.",
+    "pitch": "Both are outside Marathon County but both are recognizable buildings \u2014 a shuttered crossroads bar and the Centerpoint Drive office a major employer left. Useful as a regional sidebar or a what's-next-for-the-building piece.",
+    "access": "3 new cases"
   }
 ]
