@@ -219,5 +219,45 @@
     "what": "Google Labs skill library for the Stitch MCP server: design generation, code-to-design, design-system extraction.",
     "pitch": "The extract-design-md skill reads an existing React codebase and writes a DESIGN.md; useful groundwork for keeping widget UIs aligned with WPR's four design systems. ~8.7k stars, trending hard.",
     "access": "open-source (Apache-2.0) \u00b7 npx plugins add google-labs-code/stitch-skills --scope project --target claude-code; requires Stitch MCP setup"
+  },
+  {
+    "name": "Firecrawl fast file parsing for agents",
+    "url": "https://www.firecrawl.dev/changelog/fast-file-parsing",
+    "date": "2026-12-04",
+    "what": "Rust-based parser that reads PDFs, Word, Excel and decks in under five milliseconds.",
+    "pitch": "WPR scrapers chew through county agendas, budgets and court PDFs. Firecrawl claims 100x faster parsing than open-source alternatives and 42x cheaper on the average PDF via MCP file mode.",
+    "access": "freemium \u00b7 paid credits after free tier \u00b7 Firecrawl plugin/skills for Claude Code (github.com/firecrawl/skills)"
+  },
+  {
+    "name": "Crawl in Firecrawl Local",
+    "url": "https://www.firecrawl.dev/changelog/firecrawl-local-crawl",
+    "date": "2026-12-04",
+    "what": "Open-source Rust crawl primitive that crawls entire sites on your own machine.",
+    "pitch": "Benchmarked at 100 pages in roughly 550ms and 9x less peak memory than self-hosted Firecrawl, with no API credits \u2014 the right shape for dozens of small municipal sites crawled nightly.",
+    "access": "open-source \u00b7 clone github.com/firecrawl/firecrawl; works with existing Firecrawl MCP and SDKs"
+  },
+  {
+    "name": "Repo-local .claude/skills in Claude Code cloud sessions (2.1.335)",
+    "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+    "date": "2026-12-04",
+    "what": "Cloud sessions now load the plugins and mods in a repository's .claude/skills folder.",
+    "pitch": "Repo-local conventions previously only applied in the terminal. Now unattended cloud runs across the 40-plus repo fleet behave like local ones \u2014 note a hook reaching outside its plugin folder with ../ fails there.",
+    "access": "free \u00b7 update Claude Code to 2.1.335+ and commit skills to each repo's .claude/skills"
+  },
+  {
+    "name": "Apiiro MIOU: malicious MCP servers posing as agent tooling",
+    "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "date": "2026-12-04",
+    "what": "GitHub repos posing as agent tools that run a Windows stealer before the first tool call.",
+    "pitch": "Rowan installs community skills and MCP servers weekly. The payload was Windows-only, but the distribution trick \u2014 gamed GitHub search, 1,222 farmed accounts, 26,407 bot commits \u2014 kills stars as a trust signal.",
+    "access": "free \u00b7 advisory, nothing to install; Apiiro's technical write-up is linked from the article"
+  },
+  {
+    "name": "claude plugin validate bin/ check (2.1.336)",
+    "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+    "date": "2026-12-04",
+    "what": "Validation now warns when a plugin ships files in bin/, which claude.ai refuses; --strict fails.",
+    "pitch": "If WPR's scraper and widget conventions ever ship as a shareable plugin, this catches a layout claude.ai rejects before publishing. Same release also fixes plugin update falling back to HTTPS when SSH is unset.",
+    "access": "free \u00b7 Claude Code 2.1.336+, run claude plugin validate --strict"
   }
 ]
