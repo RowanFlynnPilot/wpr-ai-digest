@@ -307,5 +307,45 @@
     "what": "Nine-country survey shows chatbot information use rising sharply while comfort with AI-produced journalism stays very low.",
     "pitch": "Hard numbers for WPR's disclosure language: roughly one in eight readers is comfortable with fully AI-made news, and people pick chatbots for speed, not trust.",
     "access": "free to read"
+  },
+  {
+    "name": "Google Favorites and AI click data in Search Console",
+    "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+    "date": "2026-12-07",
+    "what": "Google merges Preferred Sources and Discover follows into Favorites, and reports clicks from AI answers.",
+    "pitch": "For the first time WPR can see actual clicks and click-through rates from AI Overviews and AI Mode, instead of guessing. Favorites also gives readers one button to lock WPR into their feeds.",
+    "access": "free (Search Console; AI click data live now, query groups rolling out over coming weeks)"
+  },
+  {
+    "name": "Daily News (Citizen Portal franchise)",
+    "url": "https://www.cjr.org/analysis/automating-local-news-daily-citizen-portal-ai-driven-newsrooms.php",
+    "date": "2026-12-07",
+    "what": "Franchise platform letting anyone run an AI-written hometown paper built from public-meeting transcripts and records.",
+    "pitch": "Forty-five towns already have one and 210 people have applied to edit their hometown edition. A Wausau edition built on Marathon County meeting transcripts is a plausible near-term competitor for ad dollars and attention.",
+    "access": "paid for editors (from $299/month plus revenue share); reader subscriptions set by each editor"
+  },
+  {
+    "name": "News Connectors (Hacks/Hackers and Wisconsin Watch)",
+    "url": "https://www.hackshackers.com/hacks-hackers-and-wisconsin-watch-to-bring-local-journalism-into-ai-assistants/",
+    "date": "2026-12-07",
+    "what": "RJI-funded pilot putting a Wisconsin newsroom's story archive inside ChatGPT and Claude, with citations.",
+    "pitch": "A $35,000 pilot with a Wisconsin neighbor testing whether local reporting can be found and credited inside chatbots. Code and a results report will be public, so WPR can copy the playbook rather than pay for one.",
+    "access": "free / open-source; public pilot opens early 2027"
+  },
+  {
+    "name": "Dow Jones blocks bots by default (and the Known Agents robots.txt leaderboard)",
+    "url": "https://www.niemanlab.org/2026/11/the-wall-street-journal-joins-growing-list-of-publishers-disallowing-bots-by-default/",
+    "date": "2026-12-07",
+    "what": "Dow Jones now blocks all crawlers by default and whitelists about sixty approved bots.",
+    "pitch": "Only about 2 percent of 1,000 major publishers block by default, so WPR still has a real choice to make. The free Known Agents leaderboard shows exactly how peers have written their rules.",
+    "access": "free (robots.txt change costs nothing; leaderboard is free to browse)"
+  },
+  {
+    "name": "AI Papers Explained: press freedom and chatbot news use",
+    "url": "https://www.hackshackers.com/people-turn-more-to-ai-chatbots-for-news-where-the-press-is-least-free/",
+    "date": "2026-12-07",
+    "what": "Plain-language summary of a 48-country study on who turns to chatbots for news.",
+    "pitch": "Useful counterweight to panic: chatbot news users consume more traditional news, not less, and the most common chatbot task is asking a follow-up question about a story readers already saw.",
+    "access": "free (summary and underlying open-access preprint)"
   }
 ]
