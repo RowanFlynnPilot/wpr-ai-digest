@@ -166,5 +166,69 @@
     "what": "Statewide layer of lakes and large rivers DNR flags as high quality for protection priority.",
     "pitch": "Refreshed Nov. 8, it shows which Marathon County waters DNR prioritizes \u2014 context for why some Wisconsin River and Lake Wausau stretches draw sampling and permits while others don't.",
     "access": "Update \u2014 WI DNR; free open data (CSV, GeoJSON, shapefile)"
+  },
+  {
+    "name": "BEA GDP by County and Personal Income by County, 2025",
+    "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+    "date": "2026-12-08",
+    "what": "Annual 2025 real GDP, personal income and per-capita income estimates for every U.S. county.",
+    "pitch": "Released Dec. 3, 2026: first 2025 county economic figures for Marathon County, with industry detail. Recurring every November/December, so it supports a standing county-economy tracker, not just one story.",
+    "access": "Release \u2014 U.S. Bureau of Economic Analysis; free, open API"
+  },
+  {
+    "name": "2021-2025 American Community Survey 5-Year Estimates (release statement)",
+    "url": "https://www.census.gov/newsroom/press-releases/2026/statement-on-2021-2025-acs-5-year.html",
+    "date": "2026-12-08",
+    "what": "Census confirms the 2021-2025 ACS five-year estimates are now targeted for January 2027 release.",
+    "pitch": "The only source of tract and block-group demographics for Wausau. Statement posted Dec. 4 sets a January window, giving WPR a month to write scrapers before the tables land.",
+    "access": "Coming next month \u2014 U.S. Census Bureau; free"
+  },
+  {
+    "name": "WisDOT Non-Driver Block Groups (plus tract, city/village/town, county layers)",
+    "url": "https://data-wisdot.opendata.arcgis.com/datasets/60eb13933d434868985402470134a817_3",
+    "date": "2026-12-08",
+    "what": "Census demographics joined to geography estimating households and people without a driver or vehicle.",
+    "pitch": "New Nov. 10 statewide layers at block-group resolution \u2014 fine enough to map car-free households block by block in Wausau, a geography WisDOT has never published before.",
+    "access": "New dataset \u2014 WisDOT open data; free, ArcGIS Hub download/API"
+  },
+  {
+    "name": "Wisconsin Labor Market Information Release Dates (county unemployment calendar)",
+    "url": "https://www.dwd.wisconsin.gov/press/lmi-release-dates.htm",
+    "date": "2026-12-08",
+    "what": "DWD schedule listing state and county employment/unemployment release dates through January 2027.",
+    "pitch": "October county data came out Nov. 25; November county figures land Dec. 23 and December data Jan. 27. Dates are firm enough to schedule the Marathon County jobs update instead of chasing it.",
+    "access": "Coming next month \u2014 Wisconsin DWD; free"
+  },
+  {
+    "name": "DNR Watershed Vulnerability Index",
+    "url": "https://data-wi-dnr.opendata.arcgis.com/datasets/da3e676bee8b4ab289ea18153970816c_47",
+    "date": "2026-12-08",
+    "what": "Modeled index scoring Wisconsin watersheds on vulnerability from projected land use and climate change.",
+    "pitch": "Updated Dec. 7 and statewide at subwatershed scale, so Marathon County's Wisconsin and Eau Pleine watersheds get scores. Pairs with the companion Opportunity and Health indexes for a local water-risk map.",
+    "access": "New dataset \u2014 Wisconsin DNR open data; free, ArcGIS Hub"
+  },
+  {
+    "name": "DNR High-Quality Streams",
+    "url": "https://data-wi-dnr.opendata.arcgis.com/datasets/7f69188466834be19d27f09671776b9c_62",
+    "date": "2026-12-08",
+    "what": "Stream reaches flagged as high-quality for rare resources, water quality attainment or healthy biology.",
+    "pitch": "Refreshed Dec. 1 alongside the lakes layer WPR already has. Line geometry means specific Marathon County creeks can be named, mapped and checked against impairment and contamination data.",
+    "access": "Update \u2014 Wisconsin DNR open data; free, ArcGIS Hub"
+  },
+  {
+    "name": "NSSP Emergency Department Visit Trajectories by State and Sub-State Regions",
+    "url": "https://data.cdc.gov/d/rdmq-nq56",
+    "date": "2026-12-08",
+    "what": "Percent of emergency department visits for COVID-19, flu, RSV and combined, by state and sub-state region.",
+    "pitch": "Posted Nov. 25 and sub-state, so north-central Wisconsin trends can be separated from Milwaukee and Madison \u2014 the missing granularity in WPR's communicable disease scoping.",
+    "access": "New dataset \u2014 CDC data.cdc.gov; free, Socrata API"
+  },
+  {
+    "name": "WisDOT Driver Education Grant Awarded Schools",
+    "url": "https://data-wisdot.opendata.arcgis.com/datasets/6bb7fb3f73ea4b25b3f28661d2945e5e",
+    "date": "2026-12-08",
+    "what": "Schools awarded state grants covering driver training for free/reduced-lunch eligible students, mapped statewide.",
+    "pitch": "Updated Nov. 18 with school-level points, so WPR can check which Marathon County districts secured funding and which low-income students had to pay out of pocket.",
+    "access": "Update \u2014 WisDOT open data; free, ArcGIS Hub"
   }
 ]
