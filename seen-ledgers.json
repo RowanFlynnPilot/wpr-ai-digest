@@ -557,5 +557,37 @@
     "what": "Marathon County case 2026CF000604 against a Weston man charged in a Wausau bar shooting updated Dec. 1.",
     "pitch": "A shooting inside a Wausau bar is the kind of case readers follow from charge to resolution. The tracker only shows the case moved \u2014 the docket will say whether that's a preliminary hearing, bail change or arraignment.",
     "access": "1 updated case"
+  },
+  {
+    "name": "Court tracker: both watchlist cases moved the same afternoon \u2014 bar shooting and bail jumping",
+    "url": "https://rowanflynnpilot.github.io/wpr-court-tracker/",
+    "date": "2026-12-08",
+    "what": "Both watched Marathon County cases logged updates within 30 minutes on Dec. 7.",
+    "pitch": "A Weston man charged with attempted homicide in a Wausau bar shooting and a Wausau man who pleaded not guilty to bail jumping both show docket movement \u2014 likely scheduling or plea activity worth checking before the next hearing.",
+    "access": "2 case updates"
+  },
+  {
+    "name": "Care Ledger: six new inspection records, including one with an enforcement document attached",
+    "url": "https://rowanflynnpilot.github.io/wpr-care-ledger/",
+    "date": "2026-12-08",
+    "what": "Six records added, including a Nov. 5 survey and an older complaint survey carrying enforcement paperwork.",
+    "pitch": "Most Care Ledger entries are a statement of deficiencies alone. Facility 0009722's record carries both an SOD and a separate enforcement PDF \u2014 the state escalated. A November 2026 survey at 0010042 is the fresher news hook.",
+    "access": "6 new records"
+  },
+  {
+    "name": "Property transactions: 143 new deeds recorded, but the dataset shrank \u2014 reconcile before writing",
+    "url": "https://rowanflynnpilot.github.io/wpr-property-transactions/",
+    "date": "2026-12-08",
+    "what": "143 new sales added while the total fell from 540 to 511 records.",
+    "pitch": "A big batch of late-November and early-December deeds landed, including a 9.16-acre Kronenwetter land sale between two LLCs at $201,740. But the net count dropped, so older rows left the set \u2014 worth understanding before any trend claim.",
+    "access": "143 new deeds, net -29"
+  },
+  {
+    "name": "Watch Ledger: 18 new cameras added, including a non-Flock device from a new vendor",
+    "url": "https://rowanflynnpilot.github.io/wpr-watch-ledger/",
+    "date": "2026-12-08",
+    "what": "Roster grew by 18 cameras; one Wood County unit lists manufacturer LinqThingz, not Flock.",
+    "pitch": "A second ALPR vendor showing up in the roster is new. The Wood County unit and two Milwaukee Flock cameras all list no operator, so we can't yet say which agency is running them.",
+    "access": "18 new cameras"
   }
 ]
