@@ -355,5 +355,37 @@
     "what": "Five open-weight decision models that return calibrated probabilities over fixed answer sets, not text.",
     "pitch": "Classification without generation, self-hosted. Amazon swapped Sonnet for a 4B decider on ticket labeling and cut per-million cost from roughly $22,200 to $500 with 4x lower latency.",
     "access": "open-source \u2014 Apache 2.0, 2B to 31B weights, self-host (not on Bedrock yet)"
+  },
+  {
+    "name": "Gemini Transcribe 1 and Gemini Transcribe Live 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "date": "2026-12-11",
+    "what": "Google's new speech-to-text models: 8-hour batch audio, live telephony streaming, 1,000-term custom vocabulary biasing.",
+    "pitch": "Drop-in upgrade from 3.5 Transcribe. The 8kHz telephony tuning matches scanner audio, and 1,000 custom terms teach it Marathon County street names, agencies and officials. Roughly $0.19 per audio hour.",
+    "access": "paid \u2014 Gemini API, $1.25/M audio input, ~$0.0032/min"
+  },
+  {
+    "name": "PaddleOCR-VL-1.8",
+    "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+    "date": "2026-12-11",
+    "what": "Apache-2.0 document-parsing model with new layout engine, improved reading order and cross-page table merging.",
+    "pitch": "Tops OmniDocBench v1.6 (97.44) against Gemini 4 Argon and Opus 5.5 while running a 0.9B recognizer at 4.34 pages/second \u2014 self-hosted, so scanned municipal PDFs cost nothing per page.",
+    "access": "open-source \u2014 Apache-2.0 weights, self-hosted or vLLM"
+  },
+  {
+    "name": "Async tools on the Claude Messages API",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "date": "2026-12-11",
+    "what": "Tool results can return status \"running\", letting Claude keep working until the slow result arrives.",
+    "pitch": "Long scrapes, Playwright fetches and transcription jobs no longer stall a Claude turn. A declared wait tool lets one agent loop orchestrate slow civic-data pulls instead of blocking on each.",
+    "access": "paid \u2014 Claude API, no extra fee; requires current SDK and ant CLI"
+  },
+  {
+    "name": "Generative AI performance data in the Search Console API",
+    "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+    "date": "2026-12-11",
+    "what": "Search Analytics API returns clicks, impressions and CTR from AI Overviews and AI Mode.",
+    "pitch": "First programmatic way to measure what AI search surfaces actually send WPR, pullable on a GitHub Actions cron next to Plausible, with history back to May 18, 2026.",
+    "access": "free \u2014 Search Console API with a verified property"
   }
 ]
