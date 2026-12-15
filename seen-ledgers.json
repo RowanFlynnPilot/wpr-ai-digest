@@ -589,5 +589,61 @@
     "what": "Roster grew by 18 cameras; one Wood County unit lists manufacturer LinqThingz, not Flock.",
     "pitch": "A second ALPR vendor showing up in the roster is new. The Wood County unit and two Milwaukee Flock cameras all list no operator, so we can't yet say which agency is running them.",
     "access": "18 new cameras"
+  },
+  {
+    "name": "Care Ledger: A new inspection report appeared on the state site, then vanished eight days later",
+    "url": "https://rowanflynnpilot.github.io/wpr-care-ledger/",
+    "date": "2026-12-15",
+    "what": "A Nov. 5 survey deficiency report for facility 0010042 was first seen Dec. 7 and gone Dec. 15.",
+    "pitch": "The tracker archived the PDF before the state pulled it down. Either DQA withdrew a finding or quietly re-issued it \u2014 either way, our copy is the only public one right now.",
+    "access": "8 new records"
+  },
+  {
+    "name": "Care Ledger: Backfilled records include one facility with an enforcement action attached",
+    "url": "https://rowanflynnpilot.github.io/wpr-care-ledger/",
+    "date": "2026-12-15",
+    "what": "New entries include facility 0013422, a complaint survey carrying both a deficiency report and an enforcement document.",
+    "pitch": "Enforcement documents are rarer than deficiency reports \u2014 they mean the state went past a plan of correction. Worth knowing whether this facility is local and whether the sanction is still in force.",
+    "access": "8 new records, 1 with enforcement"
+  },
+  {
+    "name": "Cleanup Ledger: RCH Enterprises solvent site closed \u2014 with strings attached",
+    "url": "https://rowanflynnpilot.github.io/wpr-cleanup-ledger/",
+    "date": "2026-12-15",
+    "what": "BRRTS case 02-72-522317 at 1430 Second St North closed Dec. 8 with continuing obligations applied.",
+    "pitch": "A chlorinated-solvent case doesn't close clean \u2014 it closes with restrictions that follow the deed. Who owns the property now, what's allowed there, and does the buyer know?",
+    "access": "3 new case events, 1 site"
+  },
+  {
+    "name": "Court tracker: Wausau bar shooting attempted-homicide case moved Dec. 10",
+    "url": "https://rowanflynnpilot.github.io/wpr-court-tracker/",
+    "date": "2026-12-15",
+    "what": "Marathon County case 2026CF000604 against a Weston man updated Dec. 10; watchlist dropped from two cases to one.",
+    "pitch": "This is the case readers follow. An update ten days ago means a hearing happened or a plea changed \u2014 and we should know which before the next calendar date passes.",
+    "access": "1 case update, list 2 to 1"
+  },
+  {
+    "name": "Property transactions: Full refresh lands, with a $509,000 farmland sale in Rib Falls",
+    "url": "https://rowanflynnpilot.github.io/wpr-property-transactions/",
+    "date": "2026-12-15",
+    "what": "523 records reloaded; notable entries include 39 agricultural acres in Rib Falls selling for $509,000.",
+    "pitch": "That's roughly $13,000 an acre for bare ag land in the Town of Rib Falls. If that's the going rate now, it's a story about who can still afford to farm here.",
+    "access": "523 records reloaded, 12 net new"
+  },
+  {
+    "name": "Property transactions: Wausau house sells to an LLC named for its own street",
+    "url": "https://rowanflynnpilot.github.io/wpr-property-transactions/",
+    "date": "2026-12-15",
+    "what": "801 Fulton Street in Wausau sold Nov. 12 for $250,000 to Fulton Property LLC.",
+    "pitch": "A single-family home bought by an LLC named after the address is usually a rental conversion or a flip. Worth checking whether this buyer shows up on other Wausau deeds.",
+    "access": "1 LLC purchase, $250,000"
+  },
+  {
+    "name": "Watch Ledger: Camera roster churns by six with no net growth",
+    "url": "https://rowanflynnpilot.github.io/wpr-watch-ledger/",
+    "date": "2026-12-15",
+    "what": "Six Flock camera records changed while the statewide total held at 2,106, including a Wood County device.",
+    "pitch": "Cameras moving without the count moving means relocations, not expansion. The new Wood County unit lists no operator \u2014 that's the gap worth asking about before anyone asks us who's watching.",
+    "access": "6 changed, 0 net new"
   }
 ]
