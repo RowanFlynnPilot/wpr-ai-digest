@@ -294,5 +294,77 @@
     "what": "The Beacon added a dedicated reporter for a neighboring county and introduced her to readers directly.",
     "pitch": "WPR's trackers stop at the county line. Beacon frames geographic expansion as an invitation to new readers rather than a staffing note \u2014 the right playbook if WPR widens coverage.",
     "access": "Newsroom \u2014 The Beacon \u00b7 free"
+  },
+  {
+    "name": "NYC housing lottery odds app + published methodology",
+    "url": "https://www.thecityreporter.nyc/2026/11/16/nyc-affordable-housing-lottery-odds-methodology/",
+    "date": "2026-12-15",
+    "what": "News app estimating a renter's real odds in the affordable housing lottery, with methods published.",
+    "pitch": "A ledger turned into a personal answer: not 'here is the data' but 'here is your chance.' WPR's Rent Ledger holds the inputs; this is the reader-facing layer we have not built.",
+    "access": "Built \u00b7 THE CITY \u00b7 free to read"
+  },
+  {
+    "name": "Wisconsin caregivers: Why do you do this work?",
+    "url": "https://wisconsinwatch.org/2026/12/wisconsin-caregivers-why-do-you-do-this-work/",
+    "date": "2026-12-15",
+    "what": "Statewide call-out asking paid and family caregivers to describe the work in their own words.",
+    "pitch": "Same beat as our Care Ledger, opposite method: they are collecting voice where we collect records. Wisconsin Watch is also the likeliest OEC partner for a shared caregiving dataset.",
+    "access": "Audience \u00b7 Wisconsin Watch \u00b7 free"
+  },
+  {
+    "name": "Wisconsin Watch audience engagement editor role",
+    "url": "https://wisconsinwatch.org/2026/11/wisconsin-watch-seeks-audience-engagement-editor-to-expand-journalisms-reach-and-impact/",
+    "date": "2026-12-15",
+    "what": "Statewide nonprofit creating an editor role dedicated to reach, engagement and distribution.",
+    "pitch": "Our biggest Wisconsin peer is putting a salaried editor behind the work WPR does off the side of a desk. The job posting doubles as a map of what funders now expect.",
+    "access": "Newsroom \u00b7 Wisconsin Watch \u00b7 free"
+  },
+  {
+    "name": "NNS 'Inside the Newsroom' audience editor hire",
+    "url": "https://milwaukeenns.org/2026/12/06/inside-the-nns-newsroom-were-hiring-an-audience-engagement-editor/",
+    "date": "2026-12-15",
+    "what": "Milwaukee newsroom announces the same new audience role, framed as a transparency post to readers.",
+    "pitch": "Two Wisconsin nonprofits creating the identical role within two weeks is a sector signal, not a coincidence. Also note the move: a hiring notice written as an audience story, not a press release.",
+    "access": "Newsroom \u00b7 Milwaukee NNS \u00b7 free"
+  },
+  {
+    "name": "What news do you need from the legislative session?",
+    "url": "https://mountainstatespotlight.org/2026/12/10/what-news-do-you-need-from-the-west-virginia-legislative-session/",
+    "date": "2026-12-15",
+    "what": "Pre-session call-out asking readers which bills and questions coverage should follow.",
+    "pitch": "This is the editorial front end Gavel lacks: before the meetings start, let readers set the watchlist. Cheap to run and it tells us which alert topics people actually want.",
+    "access": "Audience \u00b7 Mountain State Spotlight \u00b7 free"
+  },
+  {
+    "name": "Monthly community feedback report",
+    "url": "https://thebeaconnews.org/stories/2026/12/07/how-reader-tips-shape-the-beacons-kansas-city-reporting/",
+    "date": "2026-12-15",
+    "what": "Recurring post showing what readers asked last month and what the newsroom did about it.",
+    "pitch": "Makes the engagement loop visible on a schedule, which is what converts tipsters into members. WPR collects reader questions through trackers and contests but never reports back publicly.",
+    "access": "Audience \u00b7 The Beacon \u00b7 free"
+  },
+  {
+    "name": "How we investigated a Northwoods sheriff",
+    "url": "https://wisconsinwatch.org/2026/11/how-wisconsin-watch-investigated-decades-old-misconduct-allegations-against-northwoods-sheriff/",
+    "date": "2026-12-15",
+    "what": "Published methodology for assembling decades-old misconduct allegations against a rural sheriff.",
+    "pitch": "A northern Wisconsin records trail we can follow with the same county clerks and court systems our Watch Ledger already uses. Their sourcing route is reusable in Marathon County.",
+    "access": "Newsroom \u00b7 Wisconsin Watch \u00b7 free"
+  },
+  {
+    "name": "How five newsrooms investigated Operation Metro Surge",
+    "url": "https://sahanjournal.com/immigration/how-five-newsrooms-investigated-operation-metro-surge/",
+    "date": "2026-12-15",
+    "what": "Account of how five outlets pooled reporting and data on a federal immigration operation.",
+    "pitch": "The clearest recent model for the thing OEC sells: shared data, shared method, separate bylines. Worth reading as a governance template for multi-newsroom Ledger projects.",
+    "access": "Newsroom \u00b7 Sahan Journal \u00b7 free"
+  },
+  {
+    "name": "Live conversation on the flood recovery investigation",
+    "url": "https://vtdigger.org/2026/12/10/six-takeaways-from-our-live-conversation-about-vtdiggers-flood-recovery-investigation/",
+    "date": "2026-12-15",
+    "what": "Reader event unpacking a published investigation, with takeaways posted afterward for non-attendees.",
+    "pitch": "Turns one investigation into a second audience moment and a membership ask. WPR publishes accountability work and then stops; events are our clearest unbuilt revenue path.",
+    "access": "Audience \u00b7 VTDigger \u00b7 free"
   }
 ]
