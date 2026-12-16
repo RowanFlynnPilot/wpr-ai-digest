@@ -260,5 +260,29 @@
     "what": "Gmail's Gemini summarizing and drafting tools now reach every Workspace user aged 18 and older.",
     "pitch": "Previously these were limited to consumer accounts and specific editions. WPR's work accounts get inbox help on the plan they already pay for, with no tier upgrade or add-on purchase.",
     "access": "paid \u2014 included in existing Google Workspace subscription, no upgrade needed"
+  },
+  {
+    "name": "Canva Cora",
+    "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+    "date": "2026-12-16",
+    "what": "Canva's rebuilt AI assistant that builds and edits whole design projects inside the editor.",
+    "pitch": "Canva rebuilt its AI from scratch, cut delivery costs up to 95%, and put Cora on the free plan \u2014 so WPR's visual work no longer needs a designer or a Pro seat.",
+    "access": "free \u2014 live now on Canva Free, Pro and Business; Standard/Premium/Ultra effort tiers trade cost for capability"
+  },
+  {
+    "name": "Notion Notetaker",
+    "url": "https://www.notion.com/releases/2026-12-01",
+    "date": "2026-12-16",
+    "what": "Meeting recorder built into Notion that transcribes calls and writes summaries with action items.",
+    "pitch": "Replaces a separate transcription subscription: it works with any video tool, adds speaker labels on Zoom and Meet, and drops notes straight into the pages you already keep.",
+    "access": "included with Notion plans \u2014 no separate notetaker bill; admins control retention, consent notices and who sees each note"
+  },
+  {
+    "name": "Zapier Next Gen Zaps (agent-built Zaps)",
+    "url": "https://zapier.com/blog/agent-built-zaps/",
+    "date": "2026-12-16",
+    "what": "Open beta letting you describe an automation in chat and have Zapier run it permanently.",
+    "pitch": "Opened to everyone Dec 1. Describe the routine in plain English to Claude or ChatGPT; Zapier keeps it running after the chat closes, and an agent diagnoses breakages.",
+    "access": "free Zapier plan works; Next Gen Zap runs count against your plan's monthly task allowance like normal Zaps"
   }
 ]
