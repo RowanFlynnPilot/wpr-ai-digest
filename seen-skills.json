@@ -259,5 +259,45 @@
     "what": "Validation now warns when a plugin ships files in bin/, which claude.ai refuses; --strict fails.",
     "pitch": "If WPR's scraper and widget conventions ever ship as a shareable plugin, this catches a layout claude.ai rejects before publishing. Same release also fixes plugin update falling back to HTTPS when SSH is unset.",
     "access": "free \u00b7 Claude Code 2.1.336+, run claude plugin validate --strict"
+  },
+  {
+    "name": "PostgresAI Postgres agent skills (postgres-ai/postgresai)",
+    "url": "https://postgres.ai/blog/20261207-postgres-agent-skills",
+    "date": "2026-12-17",
+    "what": "Six Apache-2.0 skills for PostgreSQL 17, 18 and 19, verified against live servers with Never-generate blocklists.",
+    "pitch": "WPR's Supabase backends are plain Postgres underneath. These skills target the operational failure modes a schema-advice skill misses: lock-taking migrations, planner fallbacks, index choices on big tables. Released Dec 7, vendor-agnostic, free.",
+    "access": "open-source (Apache-2.0) \u00b7 claude plugin marketplace add postgres-ai/postgresai, then claude plugin install postgres-skills@postgresai (or npx pgai skills)"
+  },
+  {
+    "name": "github-actions-skills (saizul)",
+    "url": "https://github.com/saizul/github-actions-skills",
+    "date": "2026-12-17",
+    "what": "Skill pack with tested scripts that audit Actions workflows for security, wasted minutes, OIDC and SHA pinning.",
+    "pitch": "WPR runs scrapers as GitHub Actions crons across 40+ repos, where wasted minutes and unpinned third-party actions holding Supabase keys are the two real risks. Scripts read your YAML, logs and run history rather than guessing.",
+    "access": "open-source \u00b7 /plugin marketplace add saizul/github-actions-skills then /plugin install github-actions-skills@github-actions-skills, or clone into ~/.claude/skills"
+  },
+  {
+    "name": "Claude Code 2.1.348 \u2014 skill shell lines no longer auto-run with piped arguments",
+    "url": "https://code.claude.com/docs/en/changelog",
+    "date": "2026-12-17",
+    "what": "In claude -p and piped runs, skill ! shell lines using piped arguments beyond one plain word are left for Claude.",
+    "pitch": "A breaking change (Dec 15) aimed squarely at how WPR uses Claude Code: skills invoked non-interactively from cron. Skills that shell out on piped input will silently behave differently in Actions until arguments move into the prompt.",
+    "access": "free \u00b7 claude update (ships in Claude Code 2.1.348+)"
+  },
+  {
+    "name": "Claude Code 2.1.349 \u2014 default concurrent subagents raised to 64",
+    "url": "https://code.claude.com/docs/en/changelog",
+    "date": "2026-12-17",
+    "what": "Per-session subagent concurrency default moved from 20 to 64, or 32 on machines with 4GB RAM or less.",
+    "pitch": "Fleet-wide sweeps are WPR's bottleneck as a solo maintainer: 40+ repos means 40+ parallel inspections. Tripling the default parallelism turns a multi-hour repo-by-repo pass into one session, tunable via CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS.",
+    "access": "free \u00b7 claude update (Claude Code 2.1.349, Dec 16)"
+  },
+  {
+    "name": "Claude Code 2.1.349 \u2014 MCP server event subscriptions (beta)",
+    "url": "https://code.claude.com/docs/en/changelog",
+    "date": "2026-12-17",
+    "what": "Claude Code can subscribe to events emitted by MCP servers; opt-in beta on Pro, Max and Ultra.",
+    "pitch": "Moves agent work from polling to push. For WPR's Supabase-backed pipelines, an MCP server can signal new rows or failed inserts and have Claude Code act, rather than a cron rechecking on a schedule.",
+    "access": "free with Pro/Max/Ultra \u00b7 opt-in beta in Claude Code 2.1.349"
   }
 ]
