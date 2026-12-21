@@ -347,5 +347,45 @@
     "what": "Plain-language summary of a 48-country study on who turns to chatbots for news.",
     "pitch": "Useful counterweight to panic: chatbot news users consume more traditional news, not less, and the most common chatbot task is asking a follow-up question about a story readers already saw.",
     "access": "free (summary and underlying open-access preprint)"
+  },
+  {
+    "name": "SeeGov (free newsroom tier)",
+    "url": "https://seegov.org/backstage-access",
+    "date": "2026-12-21",
+    "what": "AI service that follows local government meetings, makes them searchable, and builds clipped highlight videos.",
+    "pitch": "Wausau, Weston and county committees often meet the same night. Knight-funded, free for three bodies, $49 monthly for fifteen, no per-seat fees; 100-plus small newsrooms in 37 states already use it.",
+    "access": "free tier (3 bodies); $49/mo up to 15; free for civic partners"
+  },
+  {
+    "name": "OpenAI\u2013Axios Local expansion (includes Madison)",
+    "url": "https://openaiglobalaffairs.substack.com/p/strong-local-news-stronger-communities",
+    "date": "2026-12-21",
+    "what": "OpenAI is funding Axios Local in 14 new markets, including Madison, adding 20-plus editorial jobs.",
+    "pitch": "An AI company is now bankrolling a free daily newsletter in Wisconsin's capital, with AI-drafted events roundups and data charts. Watch the sponsorship pressure and the workflow template.",
+    "access": "free to read; partnership not open for application"
+  },
+  {
+    "name": "Journalist's Toolbox: Best AI Tools for Journalists 2026",
+    "url": "https://journaliststoolbox.substack.com/p/2026-the-best-ai-tools-for-journalists",
+    "date": "2026-12-21",
+    "what": "Trainer Mike Reilley's year-end shortlist of AI tools he actually tested for reporting and verification.",
+    "pitch": "A tested shortlist from a journalism trainer rather than a vendor \u2014 verification, AI-text detection, archive search. Fastest way for a two-person newsroom to triage what is worth an hour.",
+    "access": "free newsletter; listed tools vary, several with free tiers"
+  },
+  {
+    "name": "McClatchy AI mandate and discipline threats (Poynter)",
+    "url": "https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/",
+    "date": "2026-12-21",
+    "what": "Reporters at five McClatchy papers must use an internal AI story tool weekly or face warnings.",
+    "pitch": "The sharpest cautionary tale yet on forcing AI use: union contracts give reporters discretion, the tool has made errors, and bylines are being withheld. Read before writing staff rules.",
+    "access": "free to read"
+  },
+  {
+    "name": "IMS AI Newsroom Pilot: newsroom 'knowledge banks'",
+    "url": "https://www.mediasupport.org/blogpost/lessons-from-10-newsrooms-putting-ai-to-work-on-their-own-terms/",
+    "date": "2026-12-21",
+    "what": "Ten small independent newsrooms built shared knowledge files so AI reviews drafts against their own standards.",
+    "pitch": "A practical alternative to generic chatbots: start from an editing problem, feed the tool your standards and audience knowledge, and keep the judgment with the editor.",
+    "access": "free to read; prototype not publicly released"
   }
 ]
