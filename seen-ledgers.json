@@ -645,5 +645,37 @@
     "what": "Six Flock camera records changed while the statewide total held at 2,106, including a Wood County device.",
     "pitch": "Cameras moving without the count moving means relocations, not expansion. The new Wood County unit lists no operator \u2014 that's the gap worth asking about before anyone asks us who's watching.",
     "access": "6 changed, 0 net new"
+  },
+  {
+    "name": "Cleanup Ledger: State closes contamination case at Aspirus Merrill Hospital",
+    "url": "https://rowanflynnpilot.github.io/wpr-cleanup-ledger/",
+    "date": "2026-12-22",
+    "what": "BRRTS case 0335599689 at 601 S Center Ave, Merrill was closed and dropped from open-case layer Dec. 16.",
+    "pitch": "A named hospital campus going from open contamination case to closed is a clean, checkable story \u2014 what was found, who paid to clean it, and whether any continuing obligations ride with the property.",
+    "access": "2 events, 1 case"
+  },
+  {
+    "name": "Property transactions: 136 new Marathon County deeds land as the dataset shrinks",
+    "url": "https://rowanflynnpilot.github.io/wpr-property-transactions/",
+    "date": "2026-12-22",
+    "what": "136 new sales recorded Dec. 11\u201317 while the total count fell from 523 to 458.",
+    "pitch": "A big single-week batch worth combing for the outliers \u2014 high prices, commercial parcels, repeat buyers, municipal purchases. The net drop also suggests the DOR file was refreshed, which is worth confirming before anyone cites totals.",
+    "access": "136 new sales"
+  },
+  {
+    "name": "Watch Ledger: Home Depot and Axon turn up in the ALPR roster",
+    "url": "https://rowanflynnpilot.github.io/wpr-watch-ledger/",
+    "date": "2026-12-22",
+    "what": "13 cameras added statewide, including one operated by The Home Depot and an Axon-made unit.",
+    "pitch": "Two shifts in one week: a private retailer named as camera operator, and a second vendor beside Flock. Neither new camera in the samples is in Marathon County, so the local angle is whether the same operators are here.",
+    "access": "13 new cameras, net -3"
+  },
+  {
+    "name": "Court tracker: Wausau bail-jumping, disorderly conduct case gets a not-guilty plea",
+    "url": "https://rowanflynnpilot.github.io/wpr-court-tracker/",
+    "date": "2026-12-22",
+    "what": "Marathon County case 2026CM000231 moved on the watchlist with a not-guilty plea entered Dec. 17.",
+    "pitch": "Thin on its own \u2014 a misdemeanor plea. Worth a look only if the defendant or the underlying incident connects to something already covered; otherwise log the next court date and move on.",
+    "access": "1 case update"
   }
 ]
