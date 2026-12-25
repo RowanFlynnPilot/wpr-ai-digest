@@ -387,5 +387,45 @@
     "what": "Search Analytics API returns clicks, impressions and CTR from AI Overviews and AI Mode.",
     "pitch": "First programmatic way to measure what AI search surfaces actually send WPR, pullable on a GitHub Actions cron next to Plausible, with history back to May 18, 2026.",
     "access": "free \u2014 Search Console API with a verified property"
+  },
+  {
+    "name": "Mistral 5 Nano and Mistral 5 Flash (preview)",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "date": "2026-12-25",
+    "what": "Open-weight Mistral 5 Nano (95B) and Flash (422B) models, available via API or self-hosted weights.",
+    "pitch": "Nano runs $0.105 input / $0.30 output per million tokens with modified-MIT weights, giving WPR a cheap second extractor and a no-vendor-lock fallback for high-volume Haiku jobs.",
+    "access": "paid API ($0.105/M input Nano, $0.21/M Flash) plus open weights under modified-MIT license"
+  },
+  {
+    "name": "Claude Opus 5.6 and Claude Sonnet 5.6",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "date": "2026-12-25",
+    "what": "New Claude models for long-running agentic coding and scoped agent work, launched December 21.",
+    "pitch": "Sonnet 5.6 at $2/$10 per MTok is the new Claude Code default, but thinking is always on and a new schema_enforcement_failed stop reason can break structured-output scrapers.",
+    "access": "paid: Sonnet 5.6 $2/$10 per MTok, Opus 5.6 $4/$20 per MTok"
+  },
+  {
+    "name": "OpenOCRv2",
+    "url": "https://arxiv.org/html/2612.19433",
+    "date": "2026-12-25",
+    "what": "Open-source OCR system under 50M parameters returning text plus precise box locations across documents and scenes.",
+    "pitch": "pdfplumber returns nothing on scanned municipal PDFs. A detector-plus-recognizer this small runs inside a GitHub Actions job with no per-page vision API bill and keeps coordinates for table rebuilding.",
+    "access": "open-source, free (code and models at Topdu/OpenOCR)"
+  },
+  {
+    "name": "Deepgram Flux STT v1.5",
+    "url": "https://developers.deepgram.com/changelog",
+    "date": "2026-12-25",
+    "what": "Streaming speech-to-text update adding cross-turn context, 55 languages, and much more effective prompted keyterms.",
+    "pitch": "Fire Watch mangles Marathon County street names and unit numbers. Cross-turn context targets exactly the short clipped dispatch replies faster-whisper fumbles, and keyterms can be seeded with local vocabulary.",
+    "access": "paid usage-based API; free API key to start"
+  },
+  {
+    "name": "Claude Resumable Messages (beta)",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "date": "2026-12-25",
+    "what": "Responses stopped by max_tokens, server timeout, or pause_turn return a token to continue from.",
+    "pitch": "Cron-driven extraction that dies mid-answer currently restarts and re-pays for the whole document. A resumption token lets the next step continue exactly where the model stopped.",
+    "access": "free beta (resumption-2026-10-08 header); normal token pricing"
   }
 ]
