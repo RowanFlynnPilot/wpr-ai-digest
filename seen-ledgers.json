@@ -677,5 +677,45 @@
     "what": "Marathon County case 2026CM000231 moved on the watchlist with a not-guilty plea entered Dec. 17.",
     "pitch": "Thin on its own \u2014 a misdemeanor plea. Worth a look only if the defendant or the underlying incident connects to something already covered; otherwise log the next court date and move on.",
     "access": "1 case update"
+  },
+  {
+    "name": "Care Ledger: complaint survey at facility 0012240 came with an enforcement document, not just a plan of correction",
+    "url": "https://rowanflynnpilot.github.io/wpr-care-ledger/",
+    "date": "2026-12-29",
+    "what": "A September 2026 complaint inspection posted three documents \u2014 statement of deficiencies, plan of correction and enforcement.",
+    "pitch": "Most complaint files stop at a plan of correction. An enforcement document means the state went further. That's the single most reportable change in this week's ledger, if the facility and the finding check out.",
+    "access": "11 new inspection records"
+  },
+  {
+    "name": "Care Ledger: a batch of inspection records expired off the state site on Dec. 28 \u2014 the archive still has them",
+    "url": "https://rowanflynnpilot.github.io/wpr-care-ledger/",
+    "date": "2026-12-29",
+    "what": "Several 2023 inspection records are flagged expired from the state portal as of Dec. 28, 2026.",
+    "pitch": "The state drops older deficiency files; our archive keeps the PDFs. Worth checking whether any expiring record belongs to a facility still operating locally \u2014 and whether families can still see its history.",
+    "access": "6 records aged off"
+  },
+  {
+    "name": "Court tracker: Wausau child sexual assault conviction moves toward sentencing",
+    "url": "https://rowanflynnpilot.github.io/wpr-court-tracker/",
+    "date": "2026-12-29",
+    "what": "Marathon County case 2023CF000217 updated Dec. 23 with the defendant convicted and awaiting sentencing.",
+    "pitch": "The only watchlist case to move this week, and it's at the stage readers follow \u2014 a conviction with a sentencing date pending. Confirm the hearing date and staff it.",
+    "access": "1 case update"
+  },
+  {
+    "name": "Property transactions: 94 new Marathon County deeds, including an LLC unloading a two-address Wausau parcel",
+    "url": "https://rowanflynnpilot.github.io/wpr-property-transactions/",
+    "date": "2026-12-29",
+    "what": "Ninety-four sales recorded, including MC P2 35, LLC selling 924 N 5th Ave and 509 W Union Ave.",
+    "pitch": "A numbered LLC selling a combined two-address Wausau property for $165,000 is the kind of entity worth tracing. Check whether the same LLC family shows up on other deeds this batch.",
+    "access": "94 new deeds"
+  },
+  {
+    "name": "Watch Ledger: roster shrinks, and a new camera vendor shows up in Wood County",
+    "url": "https://rowanflynnpilot.github.io/wpr-watch-ledger/",
+    "date": "2026-12-29",
+    "what": "Three cameras added and six removed statewide; one new unit lists manufacturer LinqThingz.",
+    "pitch": "Net loss of cameras plus a manufacturer other than Flock or Motorola is a small but real shift. None of the new units are in Marathon County \u2014 worth noting what left here, if anything.",
+    "access": "3 added, 6 removed"
   }
 ]
