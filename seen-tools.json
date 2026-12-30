@@ -284,5 +284,45 @@
     "what": "Open beta letting you describe an automation in chat and have Zapier run it permanently.",
     "pitch": "Opened to everyone Dec 1. Describe the routine in plain English to Claude or ChatGPT; Zapier keeps it running after the chat closes, and an agent diagnoses breakages.",
     "access": "free Zapier plan works; Next Gen Zap runs count against your plan's monthly task allowance like normal Zaps"
+  },
+  {
+    "name": "Claude Quick Write (dictate anywhere)",
+    "url": "https://claude.com/changelog/dictate-with-quick-write",
+    "date": "2026-12-30",
+    "what": "Hold a key and speak; Claude types cleaned-up text into whatever app you're in.",
+    "pitch": "Shipped Dec 17 on the free plan. Reporters can talk out a draft or a long email directly into WordPress or Gmail, with filler and self-corrections cleaned up automatically.",
+    "access": "free (beta on Claude Free, Pro, Max, Ultra; desktop app for macOS, Windows, Linux)"
+  },
+  {
+    "name": "Gemini agent included in Google Workspace Business plans",
+    "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+    "date": "2026-12-30",
+    "what": "Gemini for business, with multi-step agent and Deep Research, now bundled into eligible Workspace Business plans.",
+    "pitch": "Announced Dec 18: capability WPR may already be paying for. Turns Gmail threads and Drive files into reports and runs Deep Research without a separate AI subscription.",
+    "access": "paid \u2014 included at no extra cost in eligible Workspace Business plans; admin controls included"
+  },
+  {
+    "name": "Playyy",
+    "url": "https://playyy.ai/",
+    "date": "2026-12-30",
+    "what": "AI canvas that generates editable posters, social posts, slides, docs and simple sites.",
+    "pitch": "Product Hunt's #1 launch on Dec 23. Output stays as real layers you can edit word by word, and it picks up WPR's logo, colors and fonts from the site.",
+    "access": "free tier: 25 credits/day, 2K output, no commercial license; Basic $18/month, Pro $48/month"
+  },
+  {
+    "name": "Claude live translation",
+    "url": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+    "date": "2026-12-30",
+    "what": "Two people share one phone and Claude translates the conversation out loud both ways.",
+    "pitch": "Launched Dec 17 in beta across 50 voice languages. Lets a solo reporter do a doorstep interview with a non-English speaker in Wausau without booking an interpreter.",
+    "access": "paid \u2014 Claude Pro, Max or Ultra only; beta on iPhone and Android, not on the free plan"
+  },
+  {
+    "name": "Immersive Audio Overviews and comics in Gemini Notebook",
+    "url": "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+    "date": "2026-12-30",
+    "what": "Notebook turns uploaded sources into customizable spoken recaps or source-grounded comic explainers.",
+    "pitch": "Dec 18 update. A 300-page meeting packet becomes a drive-time audio recap, and a confusing budget process becomes a visual explainer built only from documents you uploaded.",
+    "access": "free tier available in Gemini Notebook; immersive audio format in beta, 18+ only"
   }
 ]
