@@ -299,5 +299,53 @@
     "what": "Claude Code can subscribe to events emitted by MCP servers; opt-in beta on Pro, Max and Ultra.",
     "pitch": "Moves agent work from polling to push. For WPR's Supabase-backed pipelines, an MCP server can signal new rows or failed inserts and have Claude Code act, rather than a cron rechecking on a schedule.",
     "access": "free with Pro/Max/Ultra \u00b7 opt-in beta in Claude Code 2.1.349"
+  },
+  {
+    "name": "Firecrawl native network capture + zero-LLM extraction in /scrape",
+    "url": "https://www.firecrawl.dev/changelog.md",
+    "date": "2026-12-31",
+    "what": "Scrape endpoint records a page's backend API calls and extracts structured fields without LLM tokens.",
+    "pitch": "Most WPR scraper breakage comes from fragile DOM selectors. Capturing the site's own JSON endpoints and extracting fields deterministically at one credit removes both token cost and parser drift from nightly crons.",
+    "access": "paid \u00b7 Firecrawl API credits (1 credit per scrape); free tier available"
+  },
+  {
+    "name": "Claude Opus 5.6 and Claude Sonnet 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "date": "2026-12-31",
+    "what": "New default Opus and Sonnet models, stronger on dense documents, charts and front-end work.",
+    "pitch": "Published December 21 at unchanged prices: Opus 5.6 $4/$20 per Mtok, Sonnet 5.6 $2/$10, both 1M context. The gains land exactly on WPR's two hardest jobs \u2014 reading scanned public records and building widgets.",
+    "access": "paid \u00b7 $4/$20 and $2/$10 per Mtok; included on Claude plans, default after claude update"
+  },
+  {
+    "name": "Skills from MCP servers (general availability)",
+    "url": "https://code.claude.com/docs/en/changelog",
+    "date": "2026-12-31",
+    "what": "MCP servers can now ship SKILL.md packages into Claude Code, out of beta since December 18.",
+    "pitch": "Skill distribution no longer requires a marketplace or a cloned folder. Vendor MCP servers Rowan already runs can push their own current instructions, and he can serve a private WPR skill bundle the same way.",
+    "access": "free \u00b7 built into Claude Code 2.1.353+ (claude update)"
+  },
+  {
+    "name": "sandbox.filesystem.ask (Claude Code 2.1.354)",
+    "url": "https://code.claude.com/docs/en/changelog",
+    "date": "2026-12-31",
+    "what": "New setting listing paths sandboxed commands cannot open until approved at a prompt.",
+    "pitch": "Rowan runs agent-written Python and Node scrapers on the same laptop that holds Supabase service keys and newsletter credentials. Path-level prompting is finer-grained than the existing write-blocking settings and survives long unattended runs.",
+    "access": "free \u00b7 settings key in Claude Code 2.1.354+"
+  },
+  {
+    "name": "Code Review scope change \u2014 runtime bugs only",
+    "url": "https://code.claude.com/docs/en/changelog",
+    "date": "2026-12-31",
+    "what": "Claude Code Review stopped flagging errors a compiler or type checker would already catch.",
+    "pitch": "A solo maintainer reviewing their own PRs needs signal, not restated type errors. Narrowing comments to bugs that appear at run time matters for scraper and cron repos where failures only surface at 4am.",
+    "access": "paid \u00b7 Claude Code Code Review, changed in 2.1.353"
+  },
+  {
+    "name": "Firecrawl free company data for agents",
+    "url": "https://www.firecrawl.dev/changelog.md",
+    "date": "2026-12-31",
+    "what": "Free agent access to funding, headcount, hiring and tech-stack data on 75M+ companies.",
+    "pitch": "Relaunched free on December 23 with provider waterfalls returning in about half a second. For a newsroom tracking who is behind local development deals and contracts, that is background research without a subscription line item.",
+    "access": "free \u00b7 via Firecrawl connector in Claude"
   }
 ]
