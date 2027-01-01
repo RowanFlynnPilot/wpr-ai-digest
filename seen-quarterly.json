@@ -79,5 +79,95 @@
     "pitch": "None of these changed a WPR build. The releases that mattered were narrow: Transcribe, cost-optimize, plugin eval, Scrapling. Frontier naming and Workspace feature drip can be skimmed or skipped.",
     "access": "Fading \u00b7 ~12 model-release picks plus 30 Workspace/ChatGPT picks, none traceable to a build change",
     "quarter": "Q3 2026"
+  },
+  {
+    "name": "The quarter's failure mode was silence, not errors",
+    "url": "https://www.reddit.com/r/webscraping/comments/1wz43q0/631_of_our_scrapers_died_unnoticed_how_many_of/",
+    "date": "2027-01-01",
+    "what": "Repeatedly the failure wasn't an error but silence: 6 of 31 scrapers dying with zero rows, WebFetch truncating past 100,000 characters, skills not loading after a cd, the $4,700 retry loop, and 5.6's new schema_enforcement_failed stop.",
+    "pitch": "Ledgers and the court, permit and property trackers are judged on completeness, yet nothing in the fleet proves a nightly run actually added rows, loaded its skills, or finished the document it started.",
+    "access": "Pattern \u00b7 7 picks across 3 digests (Field Notes Oct 3 and Oct 10; Claude Skills Radar Oct 8, Nov 5, Nov 19, Dec 17; WPR AI Digest Dec 25)",
+    "quarter": "Q4 2026"
+  },
+  {
+    "name": "Speech-to-text became cheap, diarized and vocabulary-aware",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "date": "2027-01-01",
+    "what": "Seven speech picks, spread across every month: ElevenLabs edit instructions, Deepgram Nova-3 mid-stream keyterms, Voxtral 3, Nemotron 3.5 Transcribe, Scribe v3, Gemini Transcribe 1 at roughly $0.19 per audio hour, and Deepgram Flux v1.5's cross-turn context.",
+    "pitch": "The two things WPR's audio pipelines lack \u2014 local vocabulary biasing and speaker labels \u2014 both became standard, priced near a fifth of a cent per minute. Fire Watch and Gavel are now limited by evaluation, not technology.",
+    "access": "Pattern \u00b7 7 picks across 6 WPR AI Digest editions (Oct 2 \u2013 Dec 25)",
+    "quarter": "Q4 2026"
+  },
+  {
+    "name": "Classification is moving off chat models",
+    "url": "https://thenewstack.io/aws-strands-decider-v2",
+    "date": "2027-01-01",
+    "what": "Four picks argue triage shouldn't be generation: the OpenAI Decisions API, Cloudflare Clef-omni scoring fixed options straight off audio, AWS Strands Decider v2 (Amazon's ticket labeling fell from roughly $22,200 to $500 per million), and Raschka's calibration baselines.",
+    "pitch": "WPR pays a chat model per item to triage dispatch calls, agenda items and obituaries. Fixed answer sets with calibrated probabilities cost less, run faster, and give a tunable threshold instead of prose to parse.",
+    "access": "Pattern \u00b7 4 picks across 4 editions (WPR AI Digest Oct 2, Oct 16, Nov 27; Field Notes Oct 3)",
+    "quarter": "Q4 2026"
+  },
+  {
+    "name": "Scanned-PDF parsing got cheap enough to self-host",
+    "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+    "date": "2027-01-01",
+    "what": "Six picks moved document work off per-page vision bills: Gemini server-side file slicing, PaddleOCR-VL-1.8 (97.44 on OmniDocBench at 4.34 pages/second), OpenOCRv2 under 50M parameters, Firecrawl fast file parsing, plus the two-pass extract-then-validate discipline from r/n8n.",
+    "pitch": "Permits, assessments, inspections and court filings are WPR's highest-volume input, and pdfplumber returns nothing on scans. The cheap path is now skim-then-zoom plus a deterministic validator, not a bigger model.",
+    "access": "Pattern \u00b7 6 picks across 3 digests (WPR AI Digest Oct 2, Nov 13, Nov 27, Dec 11, Dec 25; Claude Skills Radar Dec 4; Field Notes Oct 24)",
+    "quarter": "Q4 2026"
+  },
+  {
+    "name": "Readers reject AI-written news while AI-written local news arrives",
+    "url": "https://www.cjr.org/analysis/automating-local-news-daily-citizen-portal-ai-driven-newsrooms.php",
+    "date": "2027-01-01",
+    "what": "Eight picks, one shape: 12% comfortable with fully AI-made news (Reuters Institute 2026, echoed by Nieman Lab's gateway piece), against Quartz's 50-stories-a-day byline, McClatchy's Content Scaling Agents and AI mandate, and the Daily News franchise already in 45 towns.",
+    "pitch": "A Citizen Portal Wausau edition built from the same Marathon County meeting transcripts WPR uses is plausible next year. The defensible difference is a named human and a visible methods note \u2014 which readers say they accept.",
+    "access": "Pattern \u00b7 8 picks across 5 AI in Local News editions (Oct 12 \u2013 Dec 21)",
+    "quarter": "Q4 2026"
+  },
+  {
+    "name": "Crawler posture became a decision you can measure",
+    "url": "https://www.niemanlab.org/2026/11/the-wall-street-journal-joins-growing-list-of-publishers-disallowing-bots-by-default/",
+    "date": "2027-01-01",
+    "what": "Eight picks turned 'what do AI crawlers take' into a choice with data: Meta's Nov 20 business terms, the shared four-company training preference signal, Dow Jones blocking by default plus the Known Agents leaderboard, Search Console AI click data, and Wisconsin Watch's News Connectors pilot.",
+    "pitch": "WPR can now see actual clicks from AI Overviews and AI Mode before choosing a blocking posture, and a Wisconsin neighbor is publishing open code for being cited inside chatbots. Drifting by default is the one unreasonable option.",
+    "access": "Pattern \u00b7 8 picks across 3 digests (AI in Local News Oct 26, Nov 9, Nov 23, Dec 7; WPR AI Digest Dec 11; Field Notes Oct 10)",
+    "quarter": "Q4 2026"
+  },
+  {
+    "name": "Try next: rebuild Fire Watch's ear, then its judgment",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/",
+    "date": "2027-01-01",
+    "what": "Pair a keyterm-aware transcriber \u2014 Gemini Transcribe 1's 1,000-term vocabulary at ~$0.19/hour, or Deepgram Flux v1.5's cross-turn context for clipped replies \u2014 with a decision model (Clef-omni, Strands Decider v2) answering alert-or-ignore from fixed options.",
+    "pitch": "Fire Watch's two known weaknesses, mangled street names and per-item LLM triage cost, each now have a direct replacement that can be measured against the current pipeline without touching anything downstream.",
+    "access": "Try next quarter \u00b7 Fire Watch \u00b7 from Gemini Transcribe 1 (Dec 11), Deepgram Flux v1.5 (Dec 25), Clef-omni (Oct 16), Strands Decider v2 (Nov 27)",
+    "quarter": "Q4 2026"
+  },
+  {
+    "name": "Try next: give Gavel speaker labels",
+    "url": "https://elevenlabs.io/blog/scribe-v3",
+    "date": "2027-01-01",
+    "what": "Gavel still can't say who spoke. Scribe v3 Live adds diarization as a one-line model ID change, Voxtral Small Transcribe 3 does diarization plus name biasing with Mini at $0.0035/min, and Nemotron 3.5 labels up to eight speakers across hour-long recordings.",
+    "pitch": "Speaker labels are what turn a Gavel transcript into an accountability record \u2014 who moved, who dissented, who stayed silent. It is also the feature another newsroom would pay OEC for.",
+    "access": "Try next quarter \u00b7 Gavel \u00b7 from Scribe v3 (Nov 13), Voxtral 3 (Oct 30), Nemotron 3.5 Transcribe (Oct 30)",
+    "quarter": "Q4 2026"
+  },
+  {
+    "name": "Try next: stop scraping the DOM on portal sites",
+    "url": "https://www.firecrawl.dev/changelog.md",
+    "date": "2027-01-01",
+    "what": "Firecrawl's /scrape now records a page's own backend API calls and extracts fields with no LLM tokens at one credit; the r/webscraping escalation ladder and Frankensurf's benchmarked router reach the same conclusion \u2014 find the JSON, escalate only when blocked.",
+    "pitch": "Most court, permit and property tracker breakage is fragile selectors on county vendor sites. Hitting the portal's own endpoint removes both token cost and parser drift; Frankensurf measured plain HTTP still handling nearly half of 150 sites.",
+    "access": "Try next quarter \u00b7 court/permit/property trackers \u00b7 from Firecrawl network capture (Dec 31), escalation ladder (Oct 3), Frankensurf (Oct 17)",
+    "quarter": "Q4 2026"
+  },
+  {
+    "name": "Fading: reading every frontier model launch as a decision",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "date": "2027-01-01",
+    "what": "Seven frontier launches in thirteen weeks \u2014 Sonnet 5.5, Opus 5.5, GPT-6.1 Sol, Gemini 4 Argon, Gemini 4 Carbon, GPT-6.2, Opus/Sonnet 5.6 \u2014 converged on the same $2/$10 per MTok. The real cost movement came from Haiku 5.5, Muse Ember and Mistral 5 Nano.",
+    "pitch": "Each launch also carries an upgrade tax Rowan pays alone: the Claude API 2026-10-21 SDK 2.0.0 break, Opus 4.8 fast mode removal on Nov 30, and 5.6's schema_enforcement_failed stop reason breaking structured-output scrapers.",
+    "access": "Fading \u00b7 7 frontier-model picks across 5 WPR AI Digest editions (Oct 2 \u2013 Dec 25), undercut by 3 small/open-weight picks",
+    "quarter": "Q4 2026"
   }
 ]
