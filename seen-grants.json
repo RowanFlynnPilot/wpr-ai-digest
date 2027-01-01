@@ -109,5 +109,53 @@
     "what": "National campaign tripling reader gifts to newsrooms in twelve Press Forward chapter communities during April 2027.",
     "pitch": "The only local-news money I could verify as open right now \u2014 but no Wisconsin chapter is in the twelve, so WPR's real move is getting one added.",
     "access": "open now through local chapters only \u00b7 campaign runs April 1-30, 2027 \u00b7 $1M national pooled fund, gifts tripled up to each newsroom's match cap"
+  },
+  {
+    "name": "RJI Professional Innovation Fellowships \u2014 2027 class (reminder)",
+    "url": "https://rjionline.org/about-rji-fellowships/",
+    "date": "2027-01-01",
+    "what": "Remote eight-month Reynolds fellowship paying journalists to build free, public tools or resources for journalism.",
+    "pitch": "The Emerging Technology track pays $100,000 for builds impossible without the tech \u2014 WPR's AI work qualifies. Remote format suits a two-person newsroom, and the required free public release matches OEC's shared-infrastructure mission.",
+    "access": "free to apply \u00b7 deadline Jan 8 \u00b7 $75,000 individual/institutional, $100,000 emerging technology"
+  },
+  {
+    "name": "INN \u00d7 CUNY Newmark J-Corps summer internship \u2014 newsroom host applications",
+    "url": "https://inn.org/resource/internships-fellowships/",
+    "date": "2027-01-01",
+    "what": "INN member newsrooms host eight-week paid summer interns from CUNY, with partial funding for the stipend.",
+    "pitch": "Partial funding exists precisely for nonprofits that cannot fully pay an intern \u2014 WPR's situation. CUNY interns specialize in data journalism, so WPR gets a third pair of hands on civic-data work cheaply.",
+    "access": "free; partial intern funding available \u00b7 deadline Jan 11 \u00b7 requires INN membership"
+  },
+  {
+    "name": "LMA Lab for Journalism Funding \u2014 2027 Advanced Fundraising Lab",
+    "url": "https://localmedia.org/2026/12/local-media-association-opens-applications-for-2027-advanced-cohort-of-the-lab-for-journalism-funding/",
+    "date": "2027-01-01",
+    "what": "Six-month Google-backed cohort training 20 local newsrooms in advanced fundraising, including ethical AI for philanthropy.",
+    "pitch": "Tuition-free with one-on-one coaching toward a set fundraising goal. WPR fits the community-controlled, weekly-publishing criteria; the AI-for-philanthropy sessions let Rowan point existing AI tooling at donor research instead of editorial.",
+    "access": "free (Google-supported) \u00b7 rolling until Jan 12, 5 p.m. ET \u00b7 training and coaching, no cash award"
+  },
+  {
+    "name": "ProPublica Local Reporting Network \u2014 Spring 2027 cohort (reminder)",
+    "url": "https://www.propublica.org/how-to-apply/local-reporting-network",
+    "date": "2027-01-01",
+    "what": "Yearlong partnership reimbursing a local newsroom's reporter salary to produce accountability journalism with ProPublica editing.",
+    "pitch": "Up to $82,500 plus a benefits stipend effectively adds a full-time reporter to a two-person newsroom. This round is open to all US local newsrooms, not just 50-State states.",
+    "access": "free to apply \u00b7 deadline Jan 25, 11:59 p.m. ET \u00b7 up to $82,500 salary reimbursement plus benefits stipend"
+  },
+  {
+    "name": "Fund for Investigative Journalism \u2014 Regular and Seed Grants, Winter 2027 cycle (reminder)",
+    "url": "https://fij.org/apply-for-a-grant/",
+    "date": "2027-01-01",
+    "what": "Grants covering investigative reporting costs, including records fees and travel, for reporters and media outlets.",
+    "pitch": "Media outlets apply directly, so WPR is eligible as an organization. Seed grants explicitly cover open-records costs \u2014 the line item that throttles Gavel's court-record and public-document collection in Wisconsin.",
+    "access": "free to apply \u00b7 deadline Jan 29 \u00b7 up to $10,000 regular, $2,500 seed"
+  },
+  {
+    "name": "Great Lakes Local News Fellowship (Knight-Wallace), 2027\u20132028",
+    "url": "https://wallacehouse.umich.edu/knight-wallace/how-to-apply/great-lakes-news-fellowship/",
+    "date": "2027-01-01",
+    "what": "Knight-Wallace fellowship for Great Lakes local-news leaders pursuing an actionable project for their own organization.",
+    "pitch": "Wisconsin is explicitly eligible and the $90,000 stipend plus health insurance exceeds most small-newsroom salaries. Caveat: residential in Ann Arbor for the academic year, though fellows keep working with their newsrooms.",
+    "access": "free to apply \u00b7 deadline Feb 1 \u00b7 $90,000 stipend plus health insurance; residential in Ann Arbor"
   }
 ]
